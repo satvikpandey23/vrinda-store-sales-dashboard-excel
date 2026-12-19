@@ -17,9 +17,7 @@ An interactive Excel dashboard that analyzes a full year of online fashion sales
 4. [Approach](#approach)
 5. [Dashboard Components](#dashboard-components)
 6. [Key Insights](#key-insights)
-7. [Recommendations](#recommendations)
-8. [How to Use the Workbook](#how-to-use-the-workbook)
-9. [Repository Structure](#repository-structure)
+7. [Repository Structure](#repository-structure)
 
 ---
 
