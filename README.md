@@ -119,7 +119,7 @@ vrinda-store-sales-analysis-excel/
 ├── images/
 │   └── dashboard.png                      (dashboard screenshot)
 └── docs/
-    ├── data_dictionary.md                 (every column explained)
+    ├── data_dictionary.md              
     └── methodology.md                     (sheets, pivots, charts, KPIs, data checks)
 ```
 
