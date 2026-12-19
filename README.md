@@ -113,27 +113,6 @@ All figures below come from the workbook's data.
 **Fulfilment**
 - **92% of order lines were delivered.** About 7.7% were returned (3.4%), cancelled (2.7%) or refunded (1.7%). These non-delivered lines carry ₹1.47 M of order value (about 6.9% of total sales).
 
-## Recommendations
-
-These are suggestions based on the patterns above, not proven causes.
-
-1. **Protect and grow the women's segment.** With 64% of sales, women-focused campaigns and assortment have the biggest upside, especially the 30 to 49 age group.
-2. **Reduce dependence on three marketplaces.** Amazon, Myntra and Flipkart supply roughly 80% of orders, so a policy or fee change on any one of them would hit revenue hard. Test growth on Ajio, Meesho and Nalli.
-3. **Double down on "Set" products** while testing whether the low-share categories (Saree, Blouse, Bottom, Ethnic Dress) deserve more promotion or a smaller range.
-4. **Look into the second-half decline.** Sales fell from March through November. Review whether promotions, stock availability or seasonality explain it before planning next year's calendar.
-5. **Cut the 7.7% of order lines that do not complete.** Investigate return and cancellation reasons by channel and category. Even a small improvement recovers meaningful revenue.
-6. **Prioritize logistics and marketing in the top states**, and review Delhi and Kerala as the next-largest markets.
-
-## How to Use the Workbook
-
-1. Download `excel/Vrinda_Store_Data_Analysis.xlsx` and open it in desktop Excel (desktop Excel is recommended, since slicers work best there).
-2. Go to the **Vrinda_Store_Report_2022** sheet.
-3. Use the **Month, Channel and Category slicers** on the left to filter every chart at once. Click the funnel-with-cross icon on a slicer to clear it.
-4. To refresh after changing the data, go to **Data → Refresh All**.
-5. The supporting PivotTables and charts are on the other sheets, and the raw data is on `Vrinda_Store_Data`.
-
-> The workbook is about 23 MB, which is within GitHub's upload limit. If you cannot download it, the screenshot above shows the full dashboard.
-
 ## Repository Structure
 
 ```
@@ -148,28 +127,5 @@ vrinda-store-sales-analysis-excel/
     └── methodology.md                     (sheets, pivots, charts, KPIs, data checks)
 ```
 
-## Limitations and Next Steps
 
-**Limitations**
 
-- **Sales include all order statuses.** The ₹21.18 M figure is gross order value, including cancelled, returned and refunded lines. Delivered lines alone are worth ₹19.71 M.
-- **"Orders" means order lines.** The dashboard counts rows (31,047), and some Order IDs appear more than once (28,471 distinct IDs).
-- **The "Teenager" label is misleading.** The formula assigns every age below 30 to this group, and the youngest customer in the data is 18, so it really means ages 18 to 29. "Young Adult" would be a more accurate name.
-- **Dates cover only the 4th to 6th of each month.** Monthly figures therefore reflect those days, not complete months.
-- **No cost or profit data**, so the analysis covers revenue only, not profitability.
-- **One year of data**, so year-on-year growth and true seasonality cannot be measured.
-- **Minor data quality issues** (see [docs/data_dictionary.md](docs/data_dictionary.md)): inconsistent capitalization and spellings in `ship-state` and `Category`, six rows with an invalid `Size` value, and a `(blank)` slice with a 0% label in the Channels chart.
-
-**Next steps**
-
-- Clean the source data with **Power Query** (standardize state names and category capitalization, fix invalid sizes).
-- Rebuild the analysis in **SQL** (window functions for month-on-month growth and category ranking).
-- Create a **Power BI** version with drill-through by state and city.
-- Add **return and cancellation analysis** by channel and category, plus **repeat-customer analysis** using `Cust ID`.
-
-## Contact
-
-**[Your Name]** | Aspiring Data Analyst
-[LinkedIn](https://www.linkedin.com/in/your-profile) | [Email](mailto:your.email@example.com)
-
-If you found this project useful, feel free to star the repository.
