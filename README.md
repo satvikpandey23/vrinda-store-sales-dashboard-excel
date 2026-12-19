@@ -20,8 +20,6 @@ An interactive Excel dashboard that analyzes a full year of online fashion sales
 7. [Recommendations](#recommendations)
 8. [How to Use the Workbook](#how-to-use-the-workbook)
 9. [Repository Structure](#repository-structure)
-10. [Limitations and Next Steps](#limitations-and-next-steps)
-11. [Contact](#contact)
 
 ---
 
