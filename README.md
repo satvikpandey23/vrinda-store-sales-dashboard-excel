@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard that analyzes a full year of online fashion sales for Vrinda Store across seven sales channels and eight product categories, with customers all over India. It answers where the revenue comes from (channel, state, category, gender, age group), how sales moved month by month, and how many orders did not end in a successful delivery.
 
-![Vrinda Store Annual Report 2022 dashboard](Screenshot 2026-12-19 151040.png)
+![Vrinda Store Annual Report 2022 dashboard](images/dashboard.png)
 
 **At a glance:** 31,047 order lines | ₹21.18 million in sales (₹2.12 crore) | 92% of orders delivered | Women generate 64% of sales | Top 5 states bring in 53% of sales
 
