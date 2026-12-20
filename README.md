@@ -61,7 +61,7 @@ Two columns, **Age Group** and **Month**, were derived inside the workbook with 
 5. **Assembled the dashboard** on the `Vrinda_Store_Report_2022` sheet and connected **Month, Channel and Category slicers** to the PivotTables so every chart responds to the filters.
 6. **Checked the numbers** against the raw data. Monthly sales, state totals, channel counts and order-status shares all reconcile with the charts.
 
-More detail on each sheet, pivot and chart is in [docs/methodology.md](docs/methodology.md).
+
 
 ## Dashboard Components
 
